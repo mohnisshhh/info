@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mohnish</title>
+<meta name="claude:search" content="A personal contact page with a logo, a name and a job title. Visitors can scan a QR code to start a WhatsApp chat or open a LinkedIn profile. Saffron and gold glows behind a frosted-glass card, with a sun mandala logo of a lion face inside nine rays on a navy tile. Similar to a digital business card or link-in-bio page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFF7EA; --ink:#1F3864; --soft:#6B5A3E; --gold:#D4AF37; --teal:#D4AF37; --card:#FFFFFF; --line:#EEDDBB; --pink:#E07B24; --glass:rgba(255,255,255,.65);
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){color-scheme:dark;--pink:#E07B24;--glass:rgba(20,32,58,.6);--bg:#0F1B33;--ink:#F5E6C8;--soft:#C9B48A;--gold:#D4AF37;--teal:#D4AF37;--card:#14203A;--line:#2A3A5C;}
+}
+:root[data-theme="dark"]{color-scheme:dark;--pink:#E07B24;--glass:rgba(20,32,58,.6);--bg:#0F1B33;--ink:#F5E6C8;--soft:#C9B48A;--gold:#D4AF37;--teal:#D4AF37;--card:#14203A;--line:#2A3A5C;}
+*,*::before,*::after{box-sizing:inherit}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{
+  margin:0;min-height:100%;display:grid;place-items:center;
+  background:var(--bg);color:var(--ink);overflow-x:hidden;
+  font-family:"Lato",Carlito,Calibri,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  padding:clamp(.75rem,3dvh,2rem) 1rem;
+}
+body::before,body::after{content:"";position:fixed;width:22rem;height:22rem;border-radius:50%;filter:blur(70px);opacity:.55;z-index:0;animation:float 14s ease-in-out infinite alternate}
+body::before{background:var(--pink);top:-6rem;left:-6rem}
+body::after{background:var(--teal);bottom:-7rem;right:-6rem;animation-delay:-7s}
+@keyframes float{to{transform:translate(3rem,2rem) scale(1.15)}}
+main{position:relative;z-index:1;width:100%;max-width:26rem;text-align:center;padding:clamp(1.25rem,4dvh,2.75rem) clamp(1.25rem,5vw,1.75rem);border-radius:2rem;background:var(--glass);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 30px 60px -20px rgba(27,31,59,.35)}
+.logo{width:9.5rem;height:9.5rem;width:clamp(5rem,18dvh,11rem);height:clamp(5rem,18dvh,11rem);margin:0 auto clamp(.75rem,3dvh,1.75rem);display:block}
+.ring{fill:none;stroke:url(#g);stroke-width:3;stroke-linecap:round;stroke-dasharray:3 8;transform-origin:60px 60px;animation:spin 30s linear infinite}
+.seal{fill:url(#g)}
+.mk{fill:none;stroke:#fff;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:120;stroke-dashoffset:120;animation:draw 1.2s .3s ease-out forwards}
+.br{fill:none;stroke:#9EC1F5;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.role{font-size:1.05rem;font-weight:700;color:var(--ink);margin:0 0 .6rem}
+.logo{animation:rise .8s ease-out both}
+@keyframes rise{from{opacity:0;transform:scale(.85)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.m{fill:none;stroke:url(#g);filter:drop-shadow(0 4px 10px rgba(229,72,122,.45));stroke-width:11;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:200;stroke-dashoffset:200;animation:draw 1.4s .2s ease-out forwards}
+.dot{fill:var(--teal);opacity:0;animation:pop .4s 1.4s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pop{to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.m{animation:none;stroke-dashoffset:0}.dot{animation:none;opacity:1}.ring,.logo,body::before,body::after{animation:none}.mk{animation:none;stroke-dashoffset:0}}
+h1{font-size:clamp(2.2rem,min(11vw,8dvh),3.6rem);font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0 0 .9rem;background:linear-gradient(100deg,var(--ink) 35%,var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.num{font-size:1.25rem;font-weight:400;color:var(--soft);margin:0 0 2rem;letter-spacing:.02em}
+.num a{color:inherit;text-decoration:none}
+.actions{display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap}
+.btn{
+  flex:1 1 9rem;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.95rem 1.2rem;border-radius:999px;font:600 1rem/1 inherit;font-family:inherit;text-decoration:none;
+  border:2px solid var(--ink);transition:transform .15s ease;
+}
+.btn:active{transform:scale(.97)}
+.call{background:linear-gradient(120deg,#E07B24,#B3261E);color:#fff;border-color:transparent;box-shadow:0 12px 24px -8px rgba(224,123,36,.55)}
+.wa{background:transparent;color:var(--ink)}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.qr{display:inline-flex;flex-direction:column;align-items:center;gap:.8rem;margin:clamp(.75rem,2.5dvh,1.4rem) auto clamp(.75rem,3dvh,1.75rem);text-decoration:none;color:var(--ink);font-weight:700;font-size:.95rem}
+.qr #qr{background:#fff;padding:12px;border-radius:18px;border:2px solid var(--gold);box-shadow:0 12px 28px -10px rgba(224,123,36,.45);line-height:0;color:#1F3864}
+.qr #qr img,.qr #qr canvas{width:clamp(110px,24dvh,220px);height:clamp(110px,24dvh,220px);display:block}
+.qr:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border-radius:18px}
+svg.i{width:1.15rem;height:1.15rem;fill:currentColor}
+@media (min-width:800px) and (min-aspect-ratio:1/1){
+  main{max-width:60rem;display:grid;grid-template-columns:1fr auto;grid-template-areas:"logo qr" "name qr" "role qr" "act qr";align-items:center;column-gap:clamp(2rem,6vw,5rem);text-align:left;padding:clamp(2rem,6dvh,4rem) clamp(2rem,5vw,4.5rem);border-radius:2.5rem}
+  .logo{grid-area:logo;width:clamp(6rem,22dvh,12rem);height:clamp(6rem,22dvh,12rem);margin:0 0 clamp(1rem,3dvh,2rem)}
+  h1{grid-area:name;font-size:clamp(3rem,min(7vw,11dvh),5.5rem)}
+  .role{grid-area:role;font-size:clamp(1.05rem,1.6vw,1.35rem);margin-bottom:clamp(1rem,4dvh,2.25rem)}
+  .actions{grid-area:act;justify-content:flex-start}
+  .actions .btn{flex:0 0 auto;padding-inline:1.75rem}
+  .qr{grid-area:qr;margin:0;align-self:center}
+  .qr #qr img,.qr #qr canvas{width:clamp(180px,38dvh,300px);height:clamp(180px,38dvh,300px)}
+}
+</style>
+</head>
+<body>
+<main>
+  <svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Mohnish logo">
+    <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1F3864"/><stop offset="1" stop-color="#4F7FD0"/></linearGradient></defs>
+    
+    
+    <g transform="scale(0.8) translate(-455 -40)">
+      <rect x="455" y="40" width="150" height="150" rx="22" fill="#1F3864"/>
+      <g fill="#E07B24"><polygon points="530,47 521.3,80.1 538.7,80.1"/><polygon transform="rotate(40 530 115)" points="530,47 521.3,80.1 538.7,80.1"/><polygon transform="rotate(80 530 115)" points="530,47 521.3,80.1 538.7,80.1"/><polygon transform="rotate(120 530 115)" points="530,47 521.3,80.1 538.7,80.1"/><polygon transform="rotate(160 530 115)" points="530,47 521.3,80.1 538.7,80.1"/><polygon transform="rotate(200 530 115)" points="530,47 521.3,80.1 538.7,80.1"/><polygon transform="rotate(240 530 115)" points="530,47 521.3,80.1 538.7,80.1"/><polygon transform="rotate(280 530 115)" points="530,47 521.3,80.1 538.7,80.1"/><polygon transform="rotate(320 530 115)" points="530,47 521.3,80.1 538.7,80.1"/></g>
+      <g fill="#D4AF37"><polygon transform="rotate(20 530 115)" points="530,61 521.8,82 538.2,82"/><polygon transform="rotate(60 530 115)" points="530,61 521.8,82 538.2,82"/><polygon transform="rotate(100 530 115)" points="530,61 521.8,82 538.2,82"/><polygon transform="rotate(140 530 115)" points="530,61 521.8,82 538.2,82"/><polygon transform="rotate(180 530 115)" points="530,61 521.8,82 538.2,82"/><polygon transform="rotate(220 530 115)" points="530,61 521.8,82 538.2,82"/><polygon transform="rotate(260 530 115)" points="530,61 521.8,82 538.2,82"/><polygon transform="rotate(300 530 115)" points="530,61 521.8,82 538.2,82"/><polygon transform="rotate(340 530 115)" points="530,61 521.8,82 538.2,82"/></g>
+      <circle cx="530" cy="115" r="36" fill="#E07B24"/>
+      <circle cx="530" cy="115" r="33" fill="#1F3864"/>
+      <polygon points="530,90.4 546.8,100.2 549.6,119.8 538.4,138 530,142.2 521.6,138 510.4,119.8 513.2,100.2" fill="#F2C14E"/>
+      <path d="M521 104L525.5 98L530 106L534.5 98L539 104" fill="none" stroke="#B3261E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M518 111L524 114M542 111L536 114M530 125V129M525 130Q530 134 535 130" fill="none" stroke="#1F3864" stroke-width="2" stroke-linecap="round"/>
+      <polygon points="526,119 534,119 530,125" fill="#1F3864"/>
+    </g>
+    
+    
+  </svg>
+  <h1>Mohnish</h1>
+  <p class="role">Operations &amp; Business Manager | Web Developer</p>
+  <a class="qr" href="https://wa.me/919131354200" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <div id="qr"></div>
+    <span>Scan or tap to chat on WhatsApp</span>
+  </a>
+  <div class="actions">
+    <a class="btn wa" href="https://www.linkedin.com/in/mohnish-vishwakarma-0b89b977/" target="_blank" rel="noopener">
+      <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm6.5 0h3.8v1.5h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1v5.46h-4v-4.84c0-1.15-.02-2.64-1.6-2.64-1.62 0-1.86 1.26-1.86 2.56v4.92h-4z"/></svg>
+      LinkedIn
+    </a>
+  </div>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+try{new QRCode(document.getElementById('qr'),{text:'https://wa.me/919131354200',width:336,height:336,colorDark:'#1F3864',colorLight:'#ffffff',correctLevel:QRCode.CorrectLevel.M});}catch(e){var q=document.getElementById('qr');q.style.lineHeight='1.4';q.textContent='Tap to open WhatsApp';}
+</script>
+</body>
+</html>
