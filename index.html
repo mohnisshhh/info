@@ -105,10 +105,10 @@ svg.i{width:1.15rem;height:1.15rem;fill:currentColor}
     
   </svg>
   <h1>Mohnish</h1>
-  <p class="role">Operations &amp; Business Manager | Web Developer</p>
+  <p class="role" data-i18n="role">Operations &amp; Business Manager | Web Developer</p>
   <a class="qr" href="https://wa.me/919131354200" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
     <div id="qr"></div>
-    <span>Scan or tap to chat on WhatsApp</span>
+    <span data-i18n="hint">Scan or tap to chat on WhatsApp</span>
   </a>
   <div class="actions">
     <a class="btn wa" href="https://www.linkedin.com/in/mohnish-vishwakarma-0b89b977/" target="_blank" rel="noopener">
@@ -122,8 +122,8 @@ svg.i{width:1.15rem;height:1.15rem;fill:currentColor}
 try{new QRCode(document.getElementById('qr'),{text:'https://wa.me/919131354200',width:336,height:336,colorDark:'#1F3864',colorLight:'#ffffff',correctLevel:QRCode.CorrectLevel.M});}catch(e){var q=document.getElementById('qr');q.style.lineHeight='1.4';q.textContent='Tap to open WhatsApp';}
 </script>
   <nav class="actions" aria-label="Main" style="position:fixed;top:18px;left:50%;transform:translateX(-50%);z-index:10;margin:0;flex-wrap:nowrap">
-    <a class="btn" href="index.html" aria-current="page" style="flex:0 0 auto;padding:10px 22px;background:#1F3864;color:#fff">Home</a>
-    <a class="btn wa" href="shop.html" style="flex:0 0 auto;padding:10px 22px;background:rgba(255,255,255,.88);color:#1F3864">Shop</a>
-  </nav>
-</body>
+    <a class="btn" href="index.html" aria-current="page" style="flex:0 0 auto;padding:10px 16px;background:#1F3864;color:#fff"><span data-i18n="home">Home</span></a>
+    <a class="btn wa" href="shop.html" style="flex:0 0 auto;padding:10px 16px;background:rgba(255,255,255,.88);color:#1F3864"><span data-i18n="shop">Shop</span></a>
+  <span role="group" aria-label="Language / भाषा" style="display:flex;gap:2px;padding:2px;border-radius:999px;background:rgba(31,56,100,.10)"><button type="button" data-lang="en" style="border:0;cursor:pointer;font:inherit;font-weight:700;padding:8px 10px;border-radius:999px;background:transparent;color:#1F3864">EN</button><button type="button" data-lang="hi" style="border:0;cursor:pointer;font:inherit;font-weight:700;padding:8px 10px;border-radius:999px;background:transparent;color:#1F3864">हिंदी</button></span> </nav>
+<script> (function () {   var UI = {     en: { home: 'Home', shop: 'Shop', role: 'Operations & Business Manager | Web Developer', hint: 'Scan or tap to chat on WhatsApp' },     hi: { home: 'होम', shop: 'शॉप', role: 'ऑपरेशंस और बिज़नेस मैनेजर | वेब डेवलपर', hint: 'WhatsApp पर चैट करने के लिए स्कैन करें या टैप करें' }   };   var lang = 'en';   try {     var saved = localStorage.getItem('mohnishLang');     if (saved === 'hi' || saved === 'en') lang = saved;   } catch (e) {}   function apply() {     document.documentElement.lang = lang;     document.querySelectorAll('[data-i18n]').forEach(function (el) {       if (UI[lang][el.dataset.i18n]) el.textContent = UI[lang][el.dataset.i18n];     });     document.querySelectorAll('[data-lang]').forEach(function (button) {       var active = button.dataset.lang === lang;       button.style.background = active ? '#D4AF37' : 'transparent';       button.setAttribute('aria-pressed', active ? 'true' : 'false');     });   }   document.querySelectorAll('[data-lang]').forEach(function (button) {     button.addEventListener('click', function () {       lang = button.dataset.lang === 'hi' ? 'hi' : 'en';       try { localStorage.setItem('mohnishLang', lang); } catch (e) {}       apply();     });   });   apply(); })(); </script> </body>
 </html>
