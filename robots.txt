@@ -1,1 +1,4 @@
-User-agent: *Allow: /Sitemap: https://www.mohnish.xyz/sitemap.xml
+User-agent: *
+Allow: /
+
+Sitemap: https://www.mohnish.xyz/sitemap.xml
