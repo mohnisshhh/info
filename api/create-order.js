@@ -1,4 +1,4 @@
-const PRICES={'visiting-card':199,'poster-pack':299,invite:149,'combo-3in1':599,resume:299,planner:999,'business-kit':1499,'pet-planner':799,bundle:1999,shaadi:299,career:299,'ai-prompts':199,website:19999};
+const PRICES={'visiting-card':199,'poster-pack':299,invite:149,'card-poster-invite-combo':599,resume:299,planner:999,'business-kit':1499,'pet-planner':799,bundle:1999,shaadi:299,career:299,'ai-prompts':199,website:19999};
 const ALLOWED=new Set(['https://shop.mohnish.xyz','https://www.mohnish.xyz','https://mohnish.xyz']);
 function cors(req,res){const o=req.headers.origin||'';if(ALLOWED.has(o)){res.setHeader('Access-Control-Allow-Origin',o);res.setHeader('Vary','Origin');}res.setHeader('Access-Control-Allow-Methods','POST, OPTIONS');res.setHeader('Access-Control-Allow-Headers','Content-Type');}
 module.exports=async function handler(req,res){
