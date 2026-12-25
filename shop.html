@@ -82,7 +82,7 @@
     .details { margin: 0 0 16px; color: var(--muted); }
     .details summary { cursor: pointer; font-weight: 700; color: var(--navy); }
     .details ul { margin: 10px 0 0; padding-left: 20px; line-height: 1.55; }
-    .price { margin: auto 0 16px; color: var(--navy); font-size: 1.7rem; font-weight: 800; }
+    .price { margin: auto 0 16px; color: var(--navy); font-size: 1.7rem; font-weight: 800; } .price-note { font-size: .95rem; font-weight: 600; color: var(--muted); }
     .add {
       width: 100%; border: 0; cursor: pointer; font: inherit; font-weight: 700;
       background: var(--navy); color: #fff; padding: 12px 18px; border-radius: 999px;
@@ -285,7 +285,7 @@
         { id: 'ai-prompts', price: 199, emoji: '🤖', gradient: 'linear-gradient(135deg,#263238,#5b5ea6)',
           en: { name: 'AI Prompts', desc: 'A collection of prompts to get more from AI tools.', details: ['Ready-to-use prompts for everyday tasks', 'For content, business, and productivity', 'Copy, paste, and customize'] },
           hi: { name: 'AI प्रॉम्प्ट्स', desc: 'AI टूल से ज़्यादा फ़ायदा लेने के लिए प्रॉम्प्ट्स का कलेक्शन।', details: ['रोज़ के कामों के लिए तैयार प्रॉम्प्ट्स', 'कंटेंट, बिज़नेस और प्रोडक्टिविटी के लिए', 'कॉपी, पेस्ट और अपने हिसाब से बदलें'] } },
-        { id: 'test-10', emoji: '🧪', price: 10, oldPrice: null, en: { name: 'Test Product ₹10', desc: 'Payment test product. Buy only to test checkout.', details: ['For Razorpay payment testing only'] }, hi: { name: 'टेस्ट प्रोडक्ट ₹10', desc: 'पेमेंट टेस्ट प्रोडक्ट। केवल चेकआउट टेस्ट के लिए खरीदें।', details: ['केवल Razorpay पेमेंट टेस्ट के लिए'] } },   { id: 'website', price: 19999, emoji: '🌐', gradient: 'linear-gradient(135deg,#1f3864,#1565c0)',
+        { id: 'test-10', emoji: '🧪', price: 10, oldPrice: null, en: { name: 'Test Product ₹10', desc: 'Payment test product. Buy only to test checkout.', details: ['For Razorpay payment testing only'] }, hi: { name: 'टेस्ट प्रोडक्ट ₹10', desc: 'पेमेंट टेस्ट प्रोडक्ट। केवल चेकआउट टेस्ट के लिए खरीदें।', details: ['केवल Razorpay पेमेंट टेस्ट के लिए'] } },   { id: 'digital-marketing-agency', price: 9999, oldPrice: null, emoji: '📣', gradient: 'linear-gradient(135deg,#0f766e,#22c55e)', en: { name: 'Digital Marketing Agency', desc: 'Monthly marketing retainer from ₹9,999/month — social media posts, Google profile, reviews and WhatsApp campaigns, handled for you.', priceNote: '/month', badge: '📅 Monthly retainer service', details: ['Regular social media posts for your business', 'Google Business Profile updates and review management', 'WhatsApp campaign to reach your customers'] }, hi: { name: 'डिजिटल मार्केटिंग एजेंसी', desc: '₹9,999/माह से शुरू मासिक मार्केटिंग रिटेनर — सोशल मीडिया पोस्ट, Google प्रोफ़ाइल, रिव्यू और WhatsApp कैंपेन, सब आपके लिए संभाला जाएगा।', priceNote: '/माह', badge: '📅 मासिक रिटेनर सेवा', details: ['आपके व्यवसाय के लिए नियमित सोशल मीडिया पोस्ट', 'Google Business प्रोफ़ाइल अपडेट और रिव्यू प्रबंधन', 'ग्राहकों तक पहुँचने के लिए WhatsApp कैंपेन'] } }, { id: 'ai-influencer-agency', price: 2999, oldPrice: null, emoji: '🎬', gradient: 'linear-gradient(135deg,#7c3aed,#ec4899)', en: { name: 'AI Influencer Agency', desc: 'AI model reels for your brand, from ₹2,999 per reel. Monthly packages available for regular content.', priceNote: '/reel', badge: '🎬 Monthly packages available', details: ['AI influencer/model reels made for your brand', 'Script, visuals and editing handled for you', 'Monthly package available for regular reels'] }, hi: { name: 'AI इन्फ़्लुएंसर एजेंसी', desc: 'आपके ब्रांड के लिए AI मॉडल रील, ₹2,999 प्रति रील से शुरू। नियमित कंटेंट के लिए मासिक पैकेज उपलब्ध है।', priceNote: '/रील', badge: '🎬 मासिक पैकेज उपलब्ध', details: ['आपके ब्रांड के लिए बनाई गई AI इन्फ़्लुएंसर/मॉडल रील', 'स्क्रिप्ट, विज़ुअल और एडिटिंग आपके लिए संभाली जाएगी', 'नियमित रील के लिए मासिक पैकेज उपलब्ध'] } }, { id: 'crm-setup', price: 4999, oldPrice: null, emoji: '👥', gradient: 'linear-gradient(135deg,#334155,#0ea5e9)', en: { name: 'CRM Setup', desc: 'Customer tracking CRM setup for your business, from ₹4,999 one-time, with a follow-up system so no lead is missed.', priceNote: ' one-time', badge: '🛠️ One-time setup • Follow-up system', details: ['CRM setup to track customers and leads in one place', 'Follow-up system with reminders for pending customers', 'Simple setup your team can start using right away'] }, hi: { name: 'CRM सेटअप', desc: 'आपके व्यवसाय के लिए कस्टमर ट्रैकिंग CRM सेटअप, ₹4,999 एक बार से शुरू, फ़ॉलो-अप सिस्टम के साथ ताकि कोई लीड छूटे नहीं।', priceNote: ' एक बार', badge: '🛠️ एक बार सेटअप • फ़ॉलो-अप सिस्टम', details: ['ग्राहकों और लीड को एक जगह ट्रैक करने के लिए CRM सेटअप', 'बाकी ग्राहकों के लिए रिमाइंडर वाला फ़ॉलो-अप सिस्टम', 'आसान सेटअप जिसे आपकी टीम तुरंत इस्तेमाल कर सके'] } }, { id: 'website', price: 19999, emoji: '🌐', gradient: 'linear-gradient(135deg,#1f3864,#1565c0)',
           en: { name: 'Website', desc: 'A website for your business or personal brand.', details: ['Website for business or personal brand', 'Mobile-friendly pages', 'Discuss pages and content on WhatsApp'] },
           hi: { name: 'वेबसाइट', desc: 'आपके बिज़नेस या पर्सनल ब्रांड के लिए वेबसाइट।', details: ['बिज़नेस या पर्सनल ब्रांड के लिए वेबसाइट', 'मोबाइल-फ़्रेंडली पेज', 'पेज और कंटेंट पर WhatsApp पर बात करें'] } }
       ];
@@ -344,7 +344,7 @@
             + '<details class="details"><summary>' + t('details') + '</summary><ul>'
             + text.details.map(function (d) { return '<li>' + d + '</li>'; }).join('')
             + '</ul></details>'
-            + '<div><span class="delivery-badge">' + t('deliveryBadge') + '</span></div>' + '<div class="price">' + formatINR(p.price) + '</div>'
+            + '<div><span class="delivery-badge">' + (text.badge || t('deliveryBadge')) + '</span></div>' + '<div class="price">' + formatINR(p.price) + (text.priceNote ? '<span class="price-note">' + text.priceNote + '</span>' : '') + '</div>'
             + '<button class="add" type="button" data-id="' + p.id + '">' + t('addToCart') + '</button>'
             + '</section>';
         }).join('');
@@ -381,7 +381,7 @@
             + '<strong>' + item.qty + '</strong>'
             + '<button type="button" data-action="inc" data-id="' + item.id + '" aria-label="' + t('increase') + item.name + '">+</button>'
             + '</div>'
-            + '<div class="cart-item-price">' + formatINR(item.price) + ' × ' + item.qty + ' = <strong>' + formatINR(item.price * item.qty) + '</strong></div>'
+            + '<div class="cart-item-price">' + formatINR(item.price) + (item.product[lang].priceNote || '') + ' × ' + item.qty + ' = <strong>' + formatINR(item.price * item.qty) + '</strong></div>'
             + '<button class="remove" type="button" data-action="remove" data-id="' + item.id + '">' + t('remove') + '</button>'
             + '</div>';
         }).join('');
@@ -506,7 +506,7 @@
         if (lang === 'hi') {
           lines = ['नमस्ते Mohnish, मेरा ऑर्डर है:', ''];
           entries.forEach(function (item) {
-            lines.push('• ' + item.name + ' × ' + item.qty + ' — ' + formatINR(item.price * item.qty));
+            lines.push('• ' + item.name + (item.product[lang].priceNote ? ' (' + formatINR(item.price) + item.product[lang].priceNote + ')' : '') + ' × ' + item.qty + ' — ' + formatINR(item.price * item.qty));
           });
           lines.push('', 'कुल: ' + formatINR(cartTotalAmount()), '', 'नाम: ' + name, 'WhatsApp: ' + phone);
           if (email) lines.push('ईमेल: ' + email);
@@ -515,7 +515,7 @@
         } else {
           lines = ['Hi Mohnish, I want to order:', ''];
           entries.forEach(function (item) {
-            lines.push('• ' + item.name + ' × ' + item.qty + ' — ' + formatINR(item.price * item.qty));
+            lines.push('• ' + item.name + (item.product[lang].priceNote ? ' (' + formatINR(item.price) + item.product[lang].priceNote + ')' : '') + ' × ' + item.qty + ' — ' + formatINR(item.price * item.qty));
           });
           lines.push('', 'Total: ' + formatINR(cartTotalAmount()), '', 'Name: ' + name, 'WhatsApp: ' + phone);
           if (email) lines.push('Email: ' + email);
